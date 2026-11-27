@@ -1,0 +1,81 @@
+{
+  "periode_test": "01/09/2025 – 31/08/2026",
+  "jours_entrainement": 3517,
+  "resultats_test": {
+    "Naïf saisonnier (même jour, semaine précédente)": {
+      "mape_pct": 6.13,
+      "mae_mw": 3310,
+      "erreur_max_mw": 22803
+    },
+    "Régression linéaire (Ridge)": {
+      "mape_pct": 2.0,
+      "mae_mw": 1003,
+      "erreur_max_mw": 4122
+    },
+    "Gradient boosting sans météo": {
+      "mape_pct": 2.31,
+      "mae_mw": 1236,
+      "erreur_max_mw": 6519
+    },
+    "Gradient boosting, température de la veille": {
+      "mape_pct": 2.08,
+      "mae_mw": 1109,
+      "erreur_max_mw": 6699
+    },
+    "Gradient boosting avec température": {
+      "mape_pct": 1.37,
+      "mae_mw": 714,
+      "erreur_max_mw": 4068
+    },
+    "SARIMAX hebdomadaire + température": {
+      "mape_pct": 1.77,
+      "mae_mw": 915,
+      "erreur_max_mw": 5102
+    },
+    "Prévision officielle RTE (J-1)": {
+      "mape_pct": 2.39,
+      "mae_mw": 1179,
+      "erreur_max_mw": 3908
+    }
+  },
+  "validation_par_annee": {
+    "2020": {
+      "gradient_boosting": 2.78,
+      "gradient_boosting_temperature_veille": 3.12,
+      "naif": 5.8,
+      "rte": 1.17
+    },
+    "2021": {
+      "gradient_boosting": 1.48,
+      "gradient_boosting_temperature_veille": 2.13,
+      "naif": 6.81,
+      "rte": 1.22
+    },
+    "2022": {
+      "gradient_boosting": 1.69,
+      "gradient_boosting_temperature_veille": 2.28,
+      "naif": 6.24,
+      "rte": 1.48
+    },
+    "2023": {
+      "gradient_boosting": 1.74,
+      "gradient_boosting_temperature_veille": 2.25,
+      "naif": 6.25,
+      "rte": 2.48
+    },
+    "2024": {
+      "gradient_boosting": 1.37,
+      "gradient_boosting_temperature_veille": 2.02,
+      "naif": 5.81,
+      "rte": 2.41
+    },
+    "2025": {
+      "gradient_boosting": 1.41,
+      "gradient_boosting_temperature_veille": 2.11,
+      "naif": 6.04,
+      "rte": 2.27
+    }
+  },
+  "rapide": false,
+  "avertissement": "Les modèles « avec température » utilisent la température observée du jour prévu : c'est une météo parfaite, que RTE n'a pas. La comparaison équitable avec RTE est la version « température de la veille »."
+}

@@ -1,0 +1,10 @@
+{
+  "jours": 3896,
+  "periode": "01/01/2016 – 31/08/2026",
+  "conso_moyenne_gw": 52.3,
+  "ecart_hiver_ete_gw": 26.0,
+  "baisse_week_end_pct": 10.6,
+  "thermosensibilite_mw_par_degre": 2363,
+  "adf_pvalue_serie_brute": 0.0004,
+  "adf_pvalue_difference_7j": 0.0
+}
